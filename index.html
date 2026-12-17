@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f3">
+  <meta name="description" content="Undangan pernikahan Fuji Sawitri dan Putra Pranandikta. Dengan penuh rasa syukur, kami mengundang Anda untuk hadir di hari bahagia kami.">
+  <title>The Wedding of Fuji &amp; Putra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="opening" id="opening" aria-label="Sampul undangan pernikahan">
+    <div class="opening-glow"></div>
+    <div class="petals" aria-hidden="true"></div>
+    <div class="cover-card">
+      <p class="eyebrow">The Wedding Of</p>
+      <div class="monogram">F <span>&amp;</span> P</div>
+      <p class="cover-names">Fuji <i>&amp;</i> Putra</p>
+      <div class="ornament" aria-hidden="true"><span></span> ❀ <span></span></div>
+      <p class="cover-copy">Dengan penuh rasa syukur, kami mengundang Anda<br class="desktop-only"> untuk hadir di hari bahagia kami.</p>
+      <p class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+      <button class="button button-primary open-button" id="openInvitation" type="button">
+        Buka Undangan <span aria-hidden="true">↗</span>
+      </button>
+    </div>
+    <p class="cover-date">SELASA, 02 FEBRUARI 2027</p>
+  </div>
+
+  <main id="invitation" class="invitation" aria-hidden="true">
+    <div class="petals invitation-petals" aria-hidden="true"></div>
+    <header class="site-header navbar navbar-expand-md">
+      <div class="container-fluid">
+        <a class="navbar-brand brand" href="#home" aria-label="Kembali ke beranda">F<span>&amp;</span>P</a>
+        <button class="navbar-toggler menu-toggle" id="menuToggle" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Buka navigasi">
+          <i class="bi bi-list"></i>
+        </button>
+        <nav class="collapse navbar-collapse site-nav" id="siteNav" aria-label="Navigasi utama">
+          <a class="nav-link" href="#home">Beranda</a>
+          <a class="nav-link" href="#event">Acara</a>
+          <a class="nav-link" href="#gallery">Galeri</a>
+          <a class="nav-link" href="#gift">Hadiah</a>
+          <a class="nav-link" href="#rsvp">RSVP</a>
+          <a class="nav-link" href="#wishes">Ucapan</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero section" id="home">
+      <div class="hero-image" role="img" aria-label="Foto pasangan Fuji dan Putra">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Momen pernikahan romantis">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light">The Wedding Of</p>
+        <h1>Fuji <span>&amp;</span> Putra</h1>
+        <p class="hero-date">02 · 02 · 2027</p>
+        <a class="button button-light" href="#event">Lihat Undangan <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-caption">A DAY TO REMEMBER · A LOVE TO CELEBRATE</div>
+    </section>
+
+    <section class="intro section section-pad">
+      <div class="section-kicker reveal">Assalamu’alaikum warahmatullahi wabarakatuh</div>
+      <div class="floral-mark reveal" aria-hidden="true">✿</div>
+      <h2 class="section-title reveal">We Are Getting <em>Married</em></h2>
+      <p class="intro-verse reveal">“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+      <p class="verse-source reveal">QS. Ar-Rum: 21</p>
+      <p class="intro-copy reveal">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+      <div class="couple-names reveal">
+        <div><h3>Fuji Sawitri S.Kom</h3><p>Putri dari Bapak Sumantri &amp; Ibu Warjinem</p></div>
+        <span class="ampersand">&amp;</span>
+        <div><h3>Putra Pranandikta SH.,M.Kn</h3><p>Putra dari Bapak H. Budi &amp; Ibu tika</p></div>
+      </div>
+    </section>
+
+    <section class="countdown-section section section-pad">
+      <p class="eyebrow reveal">Menuju Hari Bahagia</p>
+      <h2 class="section-title reveal">Counting <em>the Days</em></h2>
+      <div class="countdown reveal" id="countdown" aria-label="Hitung mundur hari pernikahan">
+        <div class="count-item"><span id="days">00</span><small>Hari</small></div>
+        <div class="count-separator">:</div>
+        <div class="count-item"><span id="hours">00</span><small>Jam</small></div>
+        <div class="count-separator">:</div>
+        <div class="count-item"><span id="minutes">00</span><small>Menit</small></div>
+        <div class="count-separator">:</div>
+        <div class="count-item"><span id="seconds">00</span><small>Detik</small></div>
+      </div>
+      <p class="count-note reveal">Selasa, 02 Februari 2027 · Bandung, Jawa Barat</p>
+    </section>
+
+    <section class="event section section-pad" id="event">
+      <div class="section-kicker reveal">Save The Date</div>
+      <h2 class="section-title reveal">Wedding <em>Event</em></h2>
+      <p class="section-lead reveal">Dengan penuh kebahagiaan, kami menantikan kehadiran Anda.</p>
+      <div class="event-cards row g-4 justify-content-center">
+        <article class="event-card reveal col-12 col-md-5">
+          <div class="event-icon" aria-hidden="true">❀</div>
+          <p class="eyebrow">Dengan memohon ridha Allah SWT</p>
+          <h3>Akad Nikah</h3>
+          <div class="event-rule"></div>
+          <p class="event-date">Selasa, 02 Februari 2027</p>
+          <p class="event-time">08.00 – 10.00 WIB</p>
+          <p class="event-address">Gedung Serbaguna Puspa Indah<br>Jl. Ciumbuleuit No. 88, Bandung</p>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Gedung+Serbaguna+Puspa+Indah+Bandung" target="_blank" rel="noopener noreferrer">Lihat Lokasi <span aria-hidden="true">↗</span></a>
+        </article>
+        <div class="event-connector d-none d-md-block" aria-hidden="true"><span></span></div>
+        <article class="event-card reveal col-12 col-md-5">
+          <div class="event-icon" aria-hidden="true">♡</div>
+          <p class="eyebrow">Merupakan suatu kehormatan</p>
+          <h3>Resepsi Pernikahan</h3>
+          <div class="event-rule"></div>
+          <p class="event-date">Selasa, 02 Februari 2027</p>
+          <p class="event-time">11.00 – 14.00 WIB</p>
+          <p class="event-address">Gedung Serbaguna Puspa Indah<br>Jl. Ciumbuleuit No. 88, Bandung</p>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Gedung+Serbaguna+Puspa+Indah+Bandung" target="_blank" rel="noopener noreferrer">Lihat Lokasi <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section section-pad" id="gallery">
+      <div class="section-kicker reveal">Our Moments</div>
+      <h2 class="section-title reveal">Captured with <em>Love</em></h2>
+      <p class="section-lead reveal">Sepenggal cerita dari perjalanan kami.</p>
+      <div class="gallery-grid row g-3 justify-content-center">
+        <button class="gallery-photo photo-tall reveal" type="button" aria-label="Perbesar foto pasangan 1"><img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Pasangan berjalan bersama di taman"></button>
+        <button class="gallery-photo reveal" type="button" aria-label="Perbesar foto pasangan 2"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Momen romantis pasangan"></button>
+        <button class="gallery-photo reveal" type="button" aria-label="Perbesar foto pasangan 3"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Detail buket bunga pernikahan"></button>
+        <button class="gallery-photo reveal" type="button" aria-label="Perbesar foto pasangan 4"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Pasangan berpose di alam terbuka"></button>
+        <button class="gallery-photo photo-wide reveal" type="button" aria-label="Perbesar foto pasangan 5"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Dekorasi pernikahan bernuansa romantis"></button>
+      </div>
+    </section>
+
+    <section class="gift section section-pad" id="gift">
+      <div class="section-kicker reveal">A Token of Love</div>
+      <h2 class="section-title reveal">Wedding <em>Gift</em></h2>
+      <p class="gift-copy reveal">Doa dan kehadiran Anda adalah hadiah terindah bagi kami. Namun, jika memberi merupakan ungkapan kasih, Anda dapat mengirimkannya melalui informasi berikut.</p>
+      <div class="gift-card reveal">
+        <div class="gift-card-top"><span class="bank-mark">BCA</span><span class="gift-flower" aria-hidden="true">✿</span></div>
+        <p class="account-number" id="accountNumber">1234567890</p>
+        <p class="account-label">A/N Fuji Sawitri S.Kom</p>
+        <button class="button button-primary copy-button" id="copyAccount" type="button">Salin Nomor Rekening</button>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+      </div>
+      <div class="qr-card reveal">
+        <div class="qr-placeholder"><span>QR</span><small>PLACEHOLDER</small></div>
+        <div><h3>QR Code Pembayaran</h3><p>Silakan ganti gambar ini dengan QRIS resmi milik keluarga mempelai.</p></div>
+      </div>
+    </section>
+
+    <section class="rsvp section section-pad" id="rsvp">
+      <div class="section-kicker reveal">We Hope You Can Make It</div>
+      <h2 class="section-title reveal">Konfirmasi <em>Kehadiran</em></h2>
+      <p class="section-lead reveal">Bantu kami mempersiapkan hari istimewa ini dengan mengisi konfirmasi kehadiran.</p>
+      <form class="form-card reveal needs-validation" id="rsvpForm">
+        <label for="guestName">Nama</label>
+        <input class="form-control" id="guestName" name="name" type="text" placeholder="Nama lengkap Anda" required maxlength="80">
+        <label for="guestCount">Jumlah orang</label>
+        <select class="form-select" id="guestCount" name="count" required>
+          <option value="1">1 orang</option>
+          <option value="2">2 orang</option>
+          <option value="3">3 orang</option>
+          <option value="4">4 orang</option>
+        </select>
+        <label for="attendance">Konfirmasi kehadiran</label>
+        <select class="form-select" id="attendance" name="attendance" required>
+          <option value="Hadir">Hadir</option>
+          <option value="Tidak Hadir">Tidak Hadir</option>
+        </select>
+        <button class="button button-primary form-submit" type="submit">Kirim Konfirmasi <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+        <p class="form-feedback" id="rsvpFeedback" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="wishes section section-pad" id="wishes">
+      <div class="section-kicker reveal">Kind Words</div>
+      <h2 class="section-title reveal">Doa &amp; <em>Ucapan</em></h2>
+      <p class="section-lead reveal">Kirimkan doa dan ucapan terbaik untuk perjalanan baru kami.</p>
+      <form class="form-card wishes-form reveal needs-validation" id="wishesForm">
+        <label for="wishName">Nama</label>
+        <input class="form-control" id="wishName" name="name" type="text" placeholder="Nama Anda" required maxlength="80">
+        <label for="wishMessage">Ucapan dan doa</label>
+        <textarea class="form-control" id="wishMessage" name="message" rows="4" placeholder="Tuliskan ucapan terbaik..." required maxlength="500"></textarea>
+        <button class="button button-primary form-submit" type="submit">Kirim Ucapan <i class="bi bi-send" aria-hidden="true"></i></button>
+        <p class="form-feedback" id="wishesFeedback" aria-live="polite"></p>
+      </form>
+      <div class="wishes-list" id="wishesList" aria-live="polite"></div>
+    </section>
+
+    <footer class="closing section">
+      <div class="closing-content reveal">
+        <div class="floral-mark light-mark" aria-hidden="true">✿</div>
+        <p class="eyebrow light">Fuji &amp; Putra</p>
+        <h2>Terima kasih</h2>
+        <p>Merupakan kebahagiaan bagi kami atas doa dan kehadiran Anda. Semoga Allah SWT senantiasa melimpahkan keberkahan, cinta, dan kasih sayang dalam rumah tangga kami.</p>
+        <div class="closing-monogram">F <span>&amp;</span> P</div>
+        <p class="closing-caption">Thank You For Being Part of Our Special Day</p>
+      </div>
+      <p class="footer-note">Dibuat dengan penuh cinta · 2027</p>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Foto galeri diperbesar">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup foto">×</button>
+    <img id="lightboxImage" src="" alt="">
+  </div>
+  <audio id="weddingMusic" src="lagu-undangan.mp3" loop preload="none"></audio>
+  <button class="music-button" id="musicButton" type="button" aria-label="Putar musik">♫ Musik</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
